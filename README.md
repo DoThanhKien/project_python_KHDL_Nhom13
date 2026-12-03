@@ -1,7 +1,9 @@
-# Do an cuoi ky - CHUA DIEN TEN DE TAI
+# Phan tich gia xe cu va gia xe moi tai Viet Nam nam 2026
 
 ## Cau hoi phan tich
-CHUA DIEN: cau hoi cu the, so nhom, ma lop. Day la bo khung thu muc, chua phai do an hoan chinh.
+Nhom 13. De tai: Phân tích chênh lệch giá rao xe cũ so với giá xe mới tham chiếu theo dòng xe và tuổi xe tại Việt Nam năm 2026.
+
+CHUA DIEN: ma lop va cau hoi phan tich dinh luong cu the. Day la bo khung thu muc, chua phai do an hoan chinh.
 
 ## Nguon du lieu
 CHUA DIEN: it nhat hai nguon, URL, giay phep, kich thuoc, so dong va cach tai.
