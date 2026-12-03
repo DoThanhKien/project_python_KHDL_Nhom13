@@ -1,0 +1,14 @@
+seed: 42
+duong_dan:
+  raw: data/raw
+  external: data/external
+  interim: data/interim
+  processed: data/processed
+  hinh: ket_qua/hinh
+  bang: ket_qua/bang
+  tom_tat: ket_qua/tom_tat.json
+  nhat_ky: ket_qua/nhat_ky.log
+nguon_du_lieu: []
+cot_bat_buoc: []
+quy_tac_chuan_hoa: {}
+nguong: {}
