@@ -6,7 +6,17 @@ Nhom 13. De tai: Phân tích chênh lệch giá rao xe cũ so với giá xe mớ
 CHUA DIEN: ma lop va cau hoi phan tich dinh luong cu the. Day la bo khung thu muc, chua phai do an hoan chinh.
 
 ## Nguon du lieu
-CHUA DIEN: it nhat hai nguon, URL, giay phep, kich thuoc, so dong va cach tai.
+Nguon xe cu do thanh vien cung cap: `data/raw/nguon_xe_cu.csv`.
+- Dinh dang CSV, ma hoa UTF-8 (doc bang utf-8-sig), phan cach bang dau phay.
+- 27.763 dong du lieu, 3 cot; kich thuoc 17.174.921 byte.
+- Cot goc: `Đường dẫn`, `Mô tả`, `Ngày đăng và lượt xem`.
+- SHA-256: `2c3cf2e43e0b3df53a6a86ba0838a54e9d1a0f89ad498ba20505bc1c00803c13`.
+- Chua xac minh URL nguon goc, giay phep va cach thu thap; can bo sung.
+- Khi tai kho ve, lay tep goc tu thanh vien va dat dung duong dan tren.
+- Can bo sung nguon gia xe moi tham chieu de hop nhat theo de tai.
+
+File duoc giu nguyen; chua lam sach, chua trich xuat gia/thuoc tinh xe,
+chua kiem tra noi dung mo ta co thong tin dinh danh ca nhan hay khong.
 Du lieu goc dat trong data/raw/, bang tra cuu trong data/external/; khong commit data/.
 
 ## Cach chay

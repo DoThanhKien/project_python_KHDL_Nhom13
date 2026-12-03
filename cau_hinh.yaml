@@ -8,7 +8,16 @@ duong_dan:
   bang: ket_qua/bang
   tom_tat: ket_qua/tom_tat.json
   nhat_ky: ket_qua/nhat_ky.log
-nguon_du_lieu: []
+nguon_du_lieu:
+  - ten: xe_cu
+    duong_dan: data/raw/nguon_xe_cu.csv
+    dinh_dang: csv
+    ma_hoa: utf-8-sig
+    dau_phan_cach: ','
+    cot_nguon:
+      - 'Đường dẫn'
+      - 'Mô tả'
+      - 'Ngày đăng và lượt xem' 
 cot_bat_buoc: []
 quy_tac_chuan_hoa: {}
 nguong: {}
